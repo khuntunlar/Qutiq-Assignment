@@ -1,0 +1,131 @@
+html {
+  font-size: 14px;
+  min-height: 100%;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+:root {
+  --app-bg: #f4f4f4;
+  --app-primary: #00aeed;
+  --app-text: #0f0f0f;
+  --app-border: #dedede;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--app-text);
+  margin-bottom: 60px;
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: var(--app-primary);
+  box-shadow: 0 0 0 0.2rem rgba(0, 174, 237, 0.2);
+}
+
+.navbar {
+  box-shadow: 0 2px 12px rgba(15, 15, 15, 0.04);
+}
+
+.brand-mark {
+  align-items: center;
+  background: var(--app-primary);
+  border-radius: 8px;
+  color: #fff;
+  display: inline-flex;
+  height: 32px;
+  justify-content: center;
+  margin-right: 0.5rem;
+  width: 32px;
+}
+
+.page-header {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.content-panel {
+  background: #fff;
+  border: 1px solid var(--app-border);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.form-panel {
+  margin: 0 auto;
+  max-width: 760px;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--app-primary);
+  --bs-btn-border-color: var(--app-primary);
+  --bs-btn-hover-bg: #009bd4;
+  --bs-btn-hover-border-color: #009bd4;
+  --bs-btn-active-bg: #008fc4;
+  --bs-btn-active-border-color: #008fc4;
+}
+
+.description-cell {
+  max-width: 420px;
+  white-space: normal;
+}
+
+.product-cards {
+  display: none;
+}
+
+.product-card {
+  border: 1px solid var(--app-border);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.empty-state {
+  color: var(--app-text);
+}
+
+.pagination {
+  --bs-pagination-active-bg: var(--app-primary);
+  --bs-pagination-active-border-color: var(--app-primary);
+}
+
+.footer {
+  background: #fff;
+  bottom: 0;
+  line-height: 60px;
+  position: absolute;
+  width: 100%;
+}
+
+@media (max-width: 767.98px) {
+  .page-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .page-header .btn {
+    justify-content: center;
+  }
+
+  .product-table {
+    display: none;
+  }
+
+  .product-cards {
+    display: grid;
+    gap: 1rem;
+  }
+}

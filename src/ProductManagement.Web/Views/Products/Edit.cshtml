@@ -1,0 +1,36 @@
+@model Product
+
+@{
+    ViewData["Title"] = "Edit Product";
+}
+
+<div class="page-header">
+    <div>
+        <p class="text-uppercase text-muted fw-semibold small mb-1">Product Management</p>
+        <h1 class="h3 mb-0">Edit Product</h1>
+    </div>
+    <a asp-action="Index" class="btn btn-outline-secondary">
+        <i class="bi bi-arrow-left"></i>
+        Back
+    </a>
+</div>
+
+<div class="content-panel form-panel">
+    <form asp-action="Edit" method="post">
+        <input type="hidden" asp-for="Uuid" />
+        <input type="hidden" asp-for="CreatedAt" />
+        <partial name="_ProductForm" model="Model" />
+        <div class="d-flex gap-2 justify-content-end">
+            <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+            <button type="submit" class="btn btn-primary app-submit">
+                <span class="spinner-border spinner-border-sm d-none" aria-hidden="true"></span>
+                <i class="bi bi-check2-circle"></i>
+                Save Changes
+            </button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

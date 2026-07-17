@@ -1,0 +1,12 @@
+bin/
+obj/
+node_modules/
+.vs/
+.vscode/
+*.user
+*.suo
+*.rsuser
+TestResults/
+artifacts/
+logs/
+*.log
